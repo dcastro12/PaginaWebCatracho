@@ -2,9 +2,9 @@ import type { InfoMetric } from '../../types/content';
 
 export const informationSnapshot = {
   "dollar": {
-    "buy": 26.9006,
-    "sell": 27.0351,
-    "date": "2026-12-10",
+    "buy": 26.8926,
+    "sell": 27.0271,
+    "date": "2026-12-11",
     "source": "ficohsa"
   },
   "diesel": {
@@ -20,12 +20,12 @@ export const informationSnapshot = {
 export const dollarMetrics: InfoMetric[] = [
   {
     label: 'Compra',
-    value: 'L 26.9006',
+    value: 'L 26.8926',
     helper: 'Referencia de compra',
   },
   {
     label: 'Venta',
-    value: 'L 27.0351',
+    value: 'L 27.0271',
     helper: 'Referencia de venta',
   },
 ];
