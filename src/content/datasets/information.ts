@@ -4,7 +4,7 @@ export const informationSnapshot = {
   "dollar": {
     "buy": 26.8822,
     "sell": 27.0166,
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "source": "ficohsa"
   },
   "diesel": {
